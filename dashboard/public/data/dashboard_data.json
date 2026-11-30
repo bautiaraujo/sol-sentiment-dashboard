@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29T15:13:33.016565+00:00",
-  "today_price": 71.93,
-  "today_date": "2026-11-29",
+  "last_updated": "2026-11-30T18:33:48.685577+00:00",
+  "today_price": 70.5,
+  "today_date": "2026-11-30",
   "model_start_date": "2024-01-02",
-  "model_end_date": "2026-11-29",
+  "model_end_date": "2026-11-30",
   "test_cutoff": "2025-11-01",
-  "model_days": 1062,
-  "total_price_days": 1062,
+  "model_days": 1063,
+  "total_price_days": 1063,
   "sentiment_coverage_pct": 29.1,
   "fg_coverage_pct": 99.9,
   "best_sentiment_source": "fear_greed",
@@ -20,11 +20,11 @@
       "detail": "Correlación ~0 con retornos futuros. Sentimiento reactivo al precio."
     },
     "fear_greed": {
-      "n_days": 1059,
-      "corr_same_day": 0.0132,
-      "corr_next_day": 0.0059,
-      "corr_lag1": 0.005,
-      "naive_accuracy": 0.4976,
+      "n_days": 1060,
+      "corr_same_day": 0.0128,
+      "corr_next_day": 0.0067,
+      "corr_lag1": 0.0045,
+      "naive_accuracy": 0.4981,
       "conclusion": "NO_SIGNAL",
       "detail": "Sin señal predictiva significativa"
     }
@@ -70,12 +70,12 @@
   "classifier_detail": {
     "models_own_test": {
       "baseline": {
-        "accuracy": 0.5332,
+        "accuracy": 0.5344,
         "precision": 0.5048,
         "recall": 0.5676,
         "f1": 0.5344,
-        "auc": 0.5027,
-        "n_test": 392,
+        "auc": 0.5034,
+        "n_test": 393,
         "feature_importance": {
           "return": 0.1524,
           "ret_ma5": 0.122,
@@ -105,12 +105,12 @@
         }
       },
       "fear_greed": {
-        "accuracy": 0.5153,
-        "precision": 0.4913,
+        "accuracy": 0.514,
+        "precision": 0.4897,
         "recall": 0.7676,
-        "f1": 0.5992,
-        "auc": 0.5231,
-        "n_test": 392,
+        "f1": 0.5979,
+        "auc": 0.5219,
+        "n_test": 393,
         "feature_importance": {
           "return": 0.0976,
           "ret_ma5": 0.0832,
@@ -207,10 +207,10 @@
   "regression_detail": {
     "models_own_test": {
       "baseline": {
-        "mae": 2.6256,
-        "rmse": 3.7228,
-        "r2": 0.9768,
-        "n_test": 392,
+        "mae": 2.6239,
+        "rmse": 3.7197,
+        "r2": 0.9769,
+        "n_test": 393,
         "feature_importance": {
           "return": 0.1444,
           "ret_ma5": 0.1336,
@@ -238,10 +238,10 @@
         }
       },
       "fear_greed": {
-        "mae": 3.3112,
-        "rmse": 4.5734,
+        "mae": 3.316,
+        "rmse": 4.5738,
         "r2": 0.965,
-        "n_test": 392,
+        "n_test": 393,
         "feature_importance": {
           "return": 0.0906,
           "ret_ma5": 0.0897,
@@ -4551,7 +4551,11 @@
     },
     {
       "date": "2026-11-29",
-      "real": 71.93
+      "real": 71.34
+    },
+    {
+      "date": "2026-11-30",
+      "real": 70.5
     }
   ],
   "price_test": [
@@ -6903,46 +6907,52 @@
     },
     {
       "date": "2026-11-28",
-      "real": 71.93,
+      "real": 71.34,
       "pred_base": 70.16,
       "pred_full": 72.62
+    },
+    {
+      "date": "2026-11-29",
+      "real": 70.5,
+      "pred_base": 73.06,
+      "pred_full": 75.11
     }
   ],
   "forecast_7d": [
     {
-      "date": "2026-11-30",
-      "pred_base": 73.33,
-      "pred_full": 75.53
-    },
-    {
       "date": "2026-12-01",
-      "pred_base": 75.44,
-      "pred_full": 78.12
+      "pred_base": 70.75,
+      "pred_full": 73.14
     },
     {
       "date": "2026-12-02",
-      "pred_base": 78.11,
-      "pred_full": 81.41
+      "pred_base": 72.96,
+      "pred_full": 75.94
     },
     {
       "date": "2026-12-03",
-      "pred_base": 81.71,
-      "pred_full": 84.11
+      "pred_base": 76.19,
+      "pred_full": 79.19
     },
     {
       "date": "2026-12-04",
-      "pred_base": 83.48,
-      "pred_full": 87.39
+      "pred_base": 79.64,
+      "pred_full": 82.24
     },
     {
       "date": "2026-12-05",
-      "pred_base": 87.9,
-      "pred_full": 90.87
+      "pred_base": 82.33,
+      "pred_full": 85.64
     },
     {
       "date": "2026-12-06",
-      "pred_base": 90.47,
-      "pred_full": 94.06
+      "pred_base": 85.69,
+      "pred_full": 88.83
+    },
+    {
+      "date": "2026-12-07",
+      "pred_base": 86.63,
+      "pred_full": 91.46
     }
   ],
   "sentiment_daily": [
@@ -13796,7 +13806,12 @@
     {
       "date": "2026-11-29",
       "fg_value": 11,
-      "price": 71.93
+      "price": 71.34
+    },
+    {
+      "date": "2026-11-30",
+      "fg_value": 19,
+      "price": 70.5
     }
   ],
   "reddit_posts": [
